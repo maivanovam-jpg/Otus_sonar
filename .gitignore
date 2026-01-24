@@ -3,6 +3,7 @@ build/
 allure-report/
 tests/unit/ТаблицаПроверки.txt
 ConfigDumpInfo.xml
+${app.cache.fullPath}/
 dumplist.txt
 build
 out
