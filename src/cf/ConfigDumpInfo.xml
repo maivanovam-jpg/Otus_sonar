@@ -3658,8 +3658,8 @@
 		<Metadata name="CommonForm.ЭлектроннаяПодпись.Help" id="2cd04d4c-2619-40c9-adf4-7bb281f045b6.1" configVersion="0e558ef9d6412543a25995db91f63f9500000000"/>
 		<Metadata name="CommonModule.GoogleПереводчик" id="ac847dc9-e222-45cf-af4a-6fa863c919a8" configVersion="ca216e57611f9940b6890387491b22ef00000000"/>
 		<Metadata name="CommonModule.GoogleПереводчик.Module" id="ac847dc9-e222-45cf-af4a-6fa863c919a8.0" configVersion="8541fbb5f61d8941a5d9ce737ba90bce00000000"/>
-		<Metadata name="CommonModule.Otus_ТестоывйМодуль" id="d45ddb08-6260-4644-a3ac-3273e28c8fa6" configVersion="25b9f668b6be6944831402a62f97bf5c00000000"/>
-		<Metadata name="CommonModule.Otus_ТестоывйМодуль.Module" id="d45ddb08-6260-4644-a3ac-3273e28c8fa6.0" configVersion="c5d69c11bd3d1b46afd7b760744417f600000000"/>
+		<Metadata name="CommonModule.Otus_СведенияОКонфигурацииСервер" id="d45ddb08-6260-4644-a3ac-3273e28c8fa6" configVersion="4caa4174a244894393a8f5cb1727b62a00000000"/>
+		<Metadata name="CommonModule.Otus_СведенияОКонфигурацииСервер.Module" id="d45ddb08-6260-4644-a3ac-3273e28c8fa6.0" configVersion="6b7c05c57a712a40b96567c02d8eec4a00000000"/>
 		<Metadata name="CommonModule.ZipАрхивы" id="b92e2bb8-bd2f-42e3-8faa-b4a0dfec024b" configVersion="e25fd88893e32a47b70fcfe6a92e9d7600000000"/>
 		<Metadata name="CommonModule.ZipАрхивы.Module" id="b92e2bb8-bd2f-42e3-8faa-b4a0dfec024b.0" configVersion="0c03b78425381142bf7de2fdfec67d4100000000"/>
 		<Metadata name="CommonModule._ДемоЗаметки" id="ab132638-5188-470d-9432-de85f2b2c7d8" configVersion="699a02d2d09d8a4ca101dc4808f6a48900000000"/>
