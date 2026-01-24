@@ -3658,6 +3658,8 @@
 		<Metadata name="CommonForm.ЭлектроннаяПодпись.Help" id="2cd04d4c-2619-40c9-adf4-7bb281f045b6.1" configVersion="0e558ef9d6412543a25995db91f63f9500000000"/>
 		<Metadata name="CommonModule.GoogleПереводчик" id="ac847dc9-e222-45cf-af4a-6fa863c919a8" configVersion="ca216e57611f9940b6890387491b22ef00000000"/>
 		<Metadata name="CommonModule.GoogleПереводчик.Module" id="ac847dc9-e222-45cf-af4a-6fa863c919a8.0" configVersion="8541fbb5f61d8941a5d9ce737ba90bce00000000"/>
+		<Metadata name="CommonModule.Otus_ТестоывйМодуль" id="d45ddb08-6260-4644-a3ac-3273e28c8fa6" configVersion="25b9f668b6be6944831402a62f97bf5c00000000"/>
+		<Metadata name="CommonModule.Otus_ТестоывйМодуль.Module" id="d45ddb08-6260-4644-a3ac-3273e28c8fa6.0" configVersion="c5d69c11bd3d1b46afd7b760744417f600000000"/>
 		<Metadata name="CommonModule.ZipАрхивы" id="b92e2bb8-bd2f-42e3-8faa-b4a0dfec024b" configVersion="e25fd88893e32a47b70fcfe6a92e9d7600000000"/>
 		<Metadata name="CommonModule.ZipАрхивы.Module" id="b92e2bb8-bd2f-42e3-8faa-b4a0dfec024b.0" configVersion="0c03b78425381142bf7de2fdfec67d4100000000"/>
 		<Metadata name="CommonModule._ДемоЗаметки" id="ab132638-5188-470d-9432-de85f2b2c7d8" configVersion="699a02d2d09d8a4ca101dc4808f6a48900000000"/>
@@ -6526,7 +6528,7 @@
 		<Metadata name="CommonTemplate.СтруктураПодчиненности.Template" id="7a62d031-c340-4b1e-90af-fff697a2e979.0" configVersion="c04ba2266ebb8b469b03f8b0d65e322a00000000"/>
 		<Metadata name="CommonTemplate.ШтампЭлектроннойПодписиOfficeOpen" id="faf89779-2290-4d37-b1ea-e81b1b79f74c" configVersion="cc2562e2ae24da4d994323fac25fbbaf00000000"/>
 		<Metadata name="CommonTemplate.ШтампЭлектроннойПодписиOfficeOpen.Template" id="faf89779-2290-4d37-b1ea-e81b1b79f74c.0" configVersion="6108c1c06261804ca4e179b90137ac7c00000000"/>
-		<Metadata name="Configuration.БиблиотекаСтандартныхПодсистемДемо" id="66193438-abc5-410b-a1f1-a204102d1a62" configVersion="422c48fedc2d9b4784b2742a79d86bd600000000"/>
+		<Metadata name="Configuration.БиблиотекаСтандартныхПодсистемДемо" id="66193438-abc5-410b-a1f1-a204102d1a62" configVersion="0e54b11ac15f9c4fab81b38c301d2b8100000000"/>
 		<Metadata name="Configuration.БиблиотекаСтандартныхПодсистемДемо.ClientApplicationInterface" id="f389d417-7804-4810-a1c5-a13b3209ad71.b" configVersion="4bb45cb4f196734198387baa955fc87c00000000"/>
 		<Metadata name="Configuration.БиблиотекаСтандартныхПодсистемДемо.CommandInterface" id="f389d417-7804-4810-a1c5-a13b3209ad71.a" configVersion="49ded0a71e0563429c337b87b5c3601c00000000"/>
 		<Metadata name="Configuration.БиблиотекаСтандартныхПодсистемДемо.ExternalConnectionModule" id="f389d417-7804-4810-a1c5-a13b3209ad71.5" configVersion="0caa81094a37ca4faeb44c11edb8527400000000"/>
@@ -6536,7 +6538,7 @@
 		<Metadata name="Configuration.БиблиотекаСтандартныхПодсистемДемо.MainSectionPicture" id="f389d417-7804-4810-a1c5-a13b3209ad71.c" configVersion="3de3eaa28308c64fae0ff5f5042ddb3000000000"/>
 		<Metadata name="Configuration.БиблиотекаСтандартныхПодсистемДемо.ManagedApplicationModule" id="f389d417-7804-4810-a1c5-a13b3209ad71.6" configVersion="e2b1c67f8efddc42936e701f98acb5fc00000000"/>
 		<Metadata name="Configuration.БиблиотекаСтандартныхПодсистемДемо.OrdinaryApplicationModule" id="f389d417-7804-4810-a1c5-a13b3209ad71.0" configVersion="e48c0087ecaf1244891302f16de64aed00000000"/>
-		<Metadata name="Configuration.БиблиотекаСтандартныхПодсистемДемо.ParentConfigurations" id="f389d417-7804-4810-a1c5-a13b3209ad71.4" configVersion="f6e9c1e5d259f94b885887fcb862d64d00000000"/>
+		<Metadata name="Configuration.БиблиотекаСтандартныхПодсистемДемо.ParentConfigurations" id="f389d417-7804-4810-a1c5-a13b3209ad71.4" configVersion="48bf288ee993ff48b57b5fa30063764c00000000"/>
 		<Metadata name="Configuration.БиблиотекаСтандартныхПодсистемДемо.SessionModule" id="f389d417-7804-4810-a1c5-a13b3209ad71.7" configVersion="6111aa0efc307741854495283884ed3e00000000"/>
 		<Metadata name="Configuration.БиблиотекаСтандартныхПодсистемДемо.Splash" id="f389d417-7804-4810-a1c5-a13b3209ad71.2" configVersion="1415bc0beb209749a6a40fe33c4ceeee00000000"/>
 		<Metadata name="Configuration.БиблиотекаСтандартныхПодсистемДемо.StandaloneConfigurationContent" id="f389d417-7804-4810-a1c5-a13b3209ad71.f" configVersion="45873e090abc9741b0bdbf985ffbd2ea00000000"/>
